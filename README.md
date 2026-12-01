@@ -20,7 +20,15 @@ O pacote não contém jogo, saves, caches, shaders extraídos ou SDKs de terceir
 
 Dados, configurações e logs ficam por padrão em `%LOCALAPPDATA%\dimasgta6`. A variável `DIMASGTA6_HOME` pode definir outro local. Os arquivos antigos em `%LOCALAPPDATA%\victory` permanecem intactos. Não há migração automática dos saves.
 
-## Compilar
+## Avaliação no PortWatch
+
+O launcher normal usa Series S e não comprova o protocolo 1440p → 4K do Lab.
+O perfil separado em [docs/portwatch-testing.md](docs/portwatch-testing.md)
+prepara uma medição com Series X, DLSS Quality e geração de quadros desligada,
+sem reaproveitar configurações de menu. A resolução real e o gameplay ainda
+precisam ser verificados. Isso não garante uma listagem independente do fork.
+
+## Compilar o código
 
 Use o Rust indicado em `rust-toolchain.toml`, no Windows com as ferramentas de compilação C++.
 
